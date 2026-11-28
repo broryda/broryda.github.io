@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T22:53:17.888Z",
+  "updatedAt": "2026-11-28T22:53:17.887Z",
   "entries": [
     {
       "nickname": "사활의신",
@@ -168,6 +168,13 @@
       "elo": 1406,
       "streakCurrent": 5,
       "createdAt": "2026-11-26T11:32:07.031Z"
+    },
+    {
+      "nickname": "개구리바둑",
+      "solvedCount": 777,
+      "elo": 1396,
+      "streakCurrent": 1,
+      "createdAt": "2026-11-28T22:53:17.321Z"
     },
     {
       "nickname": "W.stone",
@@ -1218,13 +1225,6 @@
       "elo": 300,
       "streakCurrent": 0,
       "createdAt": "2026-11-27T19:56:51.489Z"
-    },
-    {
-      "nickname": "개구리바둑",
-      "solvedCount": 0,
-      "elo": 300,
-      "streakCurrent": 0,
-      "createdAt": "2026-11-28T22:53:17.199Z"
     },
     {
       "nickname": "키즈바둑2",
