@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T04:10:58.988Z",
+  "updatedAt": "2026-11-29T04:11:09.732Z",
   "entries": [
     {
       "nickname": "사활의신",
@@ -450,15 +450,6 @@
       "createdAt": "2026-11-28T01:46:05.803Z",
       "deviceId": "dev_msd4mwsb_jq6z9iay",
       "lastSubmittedAt": "2026-11-28T01:46:05.803Z"
-    },
-    {
-      "nickname": "사용자",
-      "solvedCount": 883,
-      "elo": 867,
-      "streakCurrent": 21,
-      "createdAt": "2026-11-28T13:03:51.596Z",
-      "deviceId": "dev_mw2jsmv8_l9nwzuxo",
-      "lastSubmittedAt": "2026-11-28T13:03:51.596Z"
     },
     {
       "nickname": "김범준이sports중계방송t비",
@@ -1086,9 +1077,9 @@
       "solvedCount": 731,
       "elo": 300,
       "streakCurrent": 1,
+      "createdAt": "2026-11-29T04:10:57.845Z",
       "deviceId": "dev_mvamibeu_m7jsuybu",
-      "lastSubmittedAt": "2026-11-29T04:10:57.845Z",
-      "createdAt": "2026-11-29T04:10:57.845Z"
+      "lastSubmittedAt": "2026-11-29T04:10:57.845Z"
     },
     {
       "nickname": "느릿느릿",
@@ -1557,6 +1548,15 @@
       "createdAt": "2026-11-27T19:56:51.489Z",
       "deviceId": "dev_muzshf8p_gkdm8dt0",
       "lastSubmittedAt": "2026-11-27T19:56:51.489Z"
+    },
+    {
+      "nickname": "사용자",
+      "solvedCount": 0,
+      "elo": 300,
+      "streakCurrent": 0,
+      "deviceId": "dev_mw2jsmv8_l9nwzuxo",
+      "lastSubmittedAt": "2026-11-29T04:11:08.785Z",
+      "createdAt": "2026-11-29T04:11:08.785Z"
     },
     {
       "nickname": "키즈바둑2",
