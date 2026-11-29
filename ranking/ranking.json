@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T08:16:40.342Z",
+  "updatedAt": "2026-11-29T08:17:09.820Z",
   "entries": [
     {
       "nickname": "사활의신",
@@ -299,6 +299,15 @@
       "lastSubmittedAt": "2026-11-29T00:54:35.987Z"
     },
     {
+      "nickname": "123456",
+      "solvedCount": 1097,
+      "elo": 1162,
+      "streakCurrent": 1,
+      "deviceId": "dev_mp16d6io_ws0t8c9l",
+      "lastSubmittedAt": "2026-11-29T08:17:09.729Z",
+      "createdAt": "2026-11-29T08:17:09.729Z"
+    },
+    {
       "nickname": "황기익",
       "solvedCount": 430,
       "elo": 1155,
@@ -306,15 +315,6 @@
       "createdAt": "2026-11-29T01:36:38.061Z",
       "deviceId": "dev_mwlb1dad_v4lekqfb",
       "lastSubmittedAt": "2026-11-29T01:36:38.061Z"
-    },
-    {
-      "nickname": "123456",
-      "solvedCount": 1096,
-      "elo": 1151,
-      "streakCurrent": 1,
-      "createdAt": "2026-11-29T08:16:29.593Z",
-      "deviceId": "dev_mp16d6io_ws0t8c9l",
-      "lastSubmittedAt": "2026-11-29T08:16:29.593Z"
     },
     {
       "nickname": "서울부라보콘바둑대회우승할놈",
@@ -996,9 +996,9 @@
       "solvedCount": 1501,
       "elo": 300,
       "streakCurrent": 1,
+      "createdAt": "2026-11-29T08:16:39.800Z",
       "deviceId": "dev_mutj75q6_jysxmsef",
-      "lastSubmittedAt": "2026-11-29T08:16:39.800Z",
-      "createdAt": "2026-11-29T08:16:39.800Z"
+      "lastSubmittedAt": "2026-11-29T08:16:39.800Z"
     },
     {
       "nickname": "코코",
