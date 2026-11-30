@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T08:39:40.566Z",
+  "updatedAt": "2026-11-30T08:39:58.416Z",
   "entries": [
     {
       "nickname": "사활의신",
@@ -65,15 +65,6 @@
       "lastSubmittedAt": "2026-11-29T09:13:07.806Z"
     },
     {
-      "nickname": "호두",
-      "solvedCount": 1662,
-      "elo": 2029,
-      "streakCurrent": 2,
-      "createdAt": "2026-11-30T08:39:33.900Z",
-      "deviceId": "dev_mvkfngfn_u3ilhd82",
-      "lastSubmittedAt": "2026-11-30T08:39:33.900Z"
-    },
-    {
       "nickname": "와팡",
       "solvedCount": 620,
       "elo": 2026,
@@ -81,6 +72,15 @@
       "createdAt": "2026-11-23T23:37:28.665Z",
       "deviceId": "dev_mql9bni8_ri650mey",
       "lastSubmittedAt": "2026-11-23T23:37:28.665Z"
+    },
+    {
+      "nickname": "호두",
+      "solvedCount": 1663,
+      "elo": 2015,
+      "streakCurrent": 2,
+      "deviceId": "dev_mvkfngfn_u3ilhd82",
+      "lastSubmittedAt": "2026-11-30T08:39:58.395Z",
+      "createdAt": "2026-11-30T08:39:58.395Z"
     },
     {
       "nickname": "결국나였다",
@@ -348,9 +348,9 @@
       "solvedCount": 1383,
       "elo": 1070,
       "streakCurrent": 1,
+      "createdAt": "2026-11-30T08:39:40.164Z",
       "deviceId": "dev_mvrtqfbj_vbtjtbqk",
-      "lastSubmittedAt": "2026-11-30T08:39:40.164Z",
-      "createdAt": "2026-11-30T08:39:40.164Z"
+      "lastSubmittedAt": "2026-11-30T08:39:40.164Z"
     },
     {
       "nickname": "늘봄 이춘택",
