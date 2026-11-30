@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T22:20:36.741Z",
+  "updatedAt": "2026-11-30T22:21:08.991Z",
   "entries": [
     {
       "nickname": "사활의신",
@@ -459,15 +459,6 @@
       "createdAt": "2026-11-27T08:34:28.926Z",
       "deviceId": "dev_mv21n4ty_ljwgmmbm",
       "lastSubmittedAt": "2026-11-27T08:34:28.926Z"
-    },
-    {
-      "nickname": "사용자",
-      "solvedCount": 913,
-      "elo": 843,
-      "streakCurrent": 24,
-      "createdAt": "2026-11-30T19:20:17.393Z",
-      "deviceId": "dev_mw2jsmv8_l9nwzuxo",
-      "lastSubmittedAt": "2026-11-30T19:20:17.393Z"
     },
     {
       "nickname": "잔머리알파고",
@@ -1041,9 +1032,9 @@
       "solvedCount": 1169,
       "elo": 300,
       "streakCurrent": 2,
+      "createdAt": "2026-11-30T22:20:36.229Z",
       "deviceId": "dev_mwh403q9_ou16bgbp",
-      "lastSubmittedAt": "2026-11-30T22:20:36.229Z",
-      "createdAt": "2026-11-30T22:20:36.229Z"
+      "lastSubmittedAt": "2026-11-30T22:20:36.229Z"
     },
     {
       "nickname": "사용자",
@@ -1602,6 +1593,15 @@
       "createdAt": "2026-11-30T14:14:42.201Z",
       "deviceId": "dev_mx3cnlhf_lexnc73b",
       "lastSubmittedAt": "2026-11-30T14:14:42.201Z"
+    },
+    {
+      "nickname": "사용자",
+      "solvedCount": 0,
+      "elo": 300,
+      "streakCurrent": 0,
+      "deviceId": "dev_mw2jsmv8_l9nwzuxo",
+      "lastSubmittedAt": "2026-11-30T22:21:07.150Z",
+      "createdAt": "2026-11-30T22:21:07.150Z"
     },
     {
       "nickname": "키즈바둑2",
