@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T06:07:06.154Z",
+  "updatedAt": "2026-11-30T06:07:06.640Z",
   "entries": [
     {
       "nickname": "사활의신",
@@ -549,6 +549,13 @@
     },
     {
       "nickname": "사용자",
+      "solvedCount": 612,
+      "elo": 507,
+      "streakCurrent": 1,
+      "createdAt": "2026-11-30T06:07:06.114Z"
+    },
+    {
+      "nickname": "사용자",
       "solvedCount": 3235,
       "elo": 506,
       "streakCurrent": 4,
@@ -560,13 +567,6 @@
       "elo": 494,
       "streakCurrent": 1,
       "createdAt": "2026-11-30T03:13:15.084Z"
-    },
-    {
-      "nickname": "사용자",
-      "solvedCount": 611,
-      "elo": 492,
-      "streakCurrent": 1,
-      "createdAt": "2026-11-30T06:06:34.038Z"
     },
     {
       "nickname": "비즐",
