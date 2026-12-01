@@ -1577,15 +1577,6 @@
       "lastSubmittedAt": "2026-11-30T14:14:42.201Z"
     },
     {
-      "nickname": "사용자",
-      "solvedCount": 0,
-      "elo": 300,
-      "streakCurrent": 0,
-      "deviceId": "dev_msgp857p_h1ngl7zh",
-      "lastSubmittedAt": "2026-12-01T10:12:31.059Z",
-      "createdAt": "2026-12-01T10:12:31.059Z"
-    },
-    {
       "nickname": "키즈바둑2",
       "solvedCount": 2570,
       "elo": 297,
@@ -1683,6 +1674,15 @@
       "createdAt": "2026-11-30T02:51:17.186Z",
       "deviceId": "dev_mtas6ige_9oqffrdh",
       "lastSubmittedAt": "2026-11-30T02:51:17.186Z"
+    },
+    {
+      "nickname": "사용자",
+      "solvedCount": 9981,
+      "elo": 271,
+      "streakCurrent": 1,
+      "deviceId": "dev_msgp857p_h1ngl7zh",
+      "lastSubmittedAt": "2026-12-01T10:12:31.887Z",
+      "createdAt": "2026-12-01T10:12:31.887Z"
     }
   ]
 }
