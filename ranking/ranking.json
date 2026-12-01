@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T11:45:51.194Z",
+  "updatedAt": "2026-12-01T11:51:10.883Z",
   "entries": [
     {
       "nickname": "사활의신",
@@ -432,15 +432,6 @@
       "createdAt": "2026-11-29T00:14:08.595Z",
       "deviceId": "dev_mq7t2aog_fjr73loy",
       "lastSubmittedAt": "2026-11-29T00:14:08.595Z"
-    },
-    {
-      "nickname": "전국초등학교 블랙리스트 김준영",
-      "solvedCount": 587,
-      "elo": 907,
-      "streakCurrent": 2,
-      "createdAt": "2026-12-01T04:32:45.438Z",
-      "deviceId": "dev_mp3cho3y_zgxmp4nv",
-      "lastSubmittedAt": "2026-12-01T04:32:45.438Z"
     },
     {
       "nickname": "무심이",
@@ -1464,9 +1455,9 @@
       "solvedCount": 7,
       "elo": 300,
       "streakCurrent": 1,
+      "createdAt": "2026-12-01T11:45:51.279Z",
       "deviceId": "dev_mx4jxvg1_0imd3dti",
-      "lastSubmittedAt": "2026-12-01T11:45:51.279Z",
-      "createdAt": "2026-12-01T11:45:51.279Z"
+      "lastSubmittedAt": "2026-12-01T11:45:51.279Z"
     },
     {
       "nickname": "사용자",
@@ -1584,6 +1575,15 @@
       "createdAt": "2026-11-30T14:14:42.201Z",
       "deviceId": "dev_mx3cnlhf_lexnc73b",
       "lastSubmittedAt": "2026-11-30T14:14:42.201Z"
+    },
+    {
+      "nickname": "전국초등학교 블랙리스트 김준영",
+      "solvedCount": 0,
+      "elo": 300,
+      "streakCurrent": 0,
+      "deviceId": "dev_mp3cho3y_zgxmp4nv",
+      "lastSubmittedAt": "2026-12-01T11:51:09.473Z",
+      "createdAt": "2026-12-01T11:51:09.473Z"
     },
     {
       "nickname": "키즈바둑2",
