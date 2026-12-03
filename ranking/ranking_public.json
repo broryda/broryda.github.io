@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T04:21:41.089Z",
+  "updatedAt": "2026-12-03T04:21:44.330Z",
   "entries": [
     {
       "nickname": "사활의신",
@@ -7,6 +7,13 @@
       "elo": 2280,
       "streakCurrent": 1,
       "createdAt": "2026-12-02T22:50:40.562Z"
+    },
+    {
+      "nickname": "넘버원가드",
+      "solvedCount": 436,
+      "elo": 2201,
+      "streakCurrent": 1,
+      "createdAt": "2026-12-03T04:21:39.856Z"
     },
     {
       "nickname": "npa",
@@ -238,13 +245,6 @@
       "elo": 1103,
       "streakCurrent": 1,
       "createdAt": "2026-12-03T02:46:40.577Z"
-    },
-    {
-      "nickname": "123456",
-      "solvedCount": 1524,
-      "elo": 1087,
-      "streakCurrent": 5,
-      "createdAt": "2026-12-02T15:38:42.759Z"
     },
     {
       "nickname": "사용자",
@@ -1164,11 +1164,11 @@
       "createdAt": "2026-12-02T12:20:51.043Z"
     },
     {
-      "nickname": "넘버원가드",
+      "nickname": "123456",
       "solvedCount": 0,
       "elo": 300,
       "streakCurrent": 0,
-      "createdAt": "2026-12-03T04:21:39.735Z"
+      "createdAt": "2026-12-03T04:21:43.192Z"
     },
     {
       "nickname": "사용자",
