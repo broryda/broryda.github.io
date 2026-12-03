@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T00:57:02.410Z",
+  "updatedAt": "2026-12-03T00:59:11.488Z",
   "entries": [
     {
       "nickname": "사활의신",
@@ -60,9 +60,9 @@
       "solvedCount": 2874,
       "elo": 2113,
       "streakCurrent": 4,
+      "createdAt": "2026-12-03T00:57:02.036Z",
       "deviceId": "dev_mp9autn7_tr3eb4pq",
-      "lastSubmittedAt": "2026-12-03T00:57:02.036Z",
-      "createdAt": "2026-12-03T00:57:02.036Z"
+      "lastSubmittedAt": "2026-12-03T00:57:02.036Z"
     },
     {
       "nickname": "박재동",
@@ -432,15 +432,6 @@
       "createdAt": "2026-11-29T00:14:08.595Z",
       "deviceId": "dev_mq7t2aog_fjr73loy",
       "lastSubmittedAt": "2026-11-29T00:14:08.595Z"
-    },
-    {
-      "nickname": "사용자",
-      "solvedCount": 923,
-      "elo": 909,
-      "streakCurrent": 25,
-      "createdAt": "2026-12-01T16:12:33.154Z",
-      "deviceId": "dev_mw2jsmv8_l9nwzuxo",
-      "lastSubmittedAt": "2026-12-01T16:12:33.154Z"
     },
     {
       "nickname": "전국초등학교 블랙리스트 김준영",
@@ -1539,6 +1530,15 @@
       "createdAt": "2026-12-02T12:20:51.043Z",
       "deviceId": "dev_mvjflio8_fknmqm45",
       "lastSubmittedAt": "2026-12-02T12:20:51.043Z"
+    },
+    {
+      "nickname": "사용자",
+      "solvedCount": 0,
+      "elo": 300,
+      "streakCurrent": 0,
+      "deviceId": "dev_mw2jsmv8_l9nwzuxo",
+      "lastSubmittedAt": "2026-12-03T00:59:10.314Z",
+      "createdAt": "2026-12-03T00:59:10.314Z"
     },
     {
       "nickname": "사용자",
