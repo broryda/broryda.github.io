@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T11:40:32.935Z",
+  "updatedAt": "2026-12-04T11:40:36.853Z",
   "entries": [
     {
       "nickname": "사활의신",
@@ -353,15 +353,6 @@
       "lastSubmittedAt": "2026-12-04T10:00:01.880395Z"
     },
     {
-      "nickname": "은수",
-      "solvedCount": 305,
-      "elo": 1033,
-      "streakCurrent": 1,
-      "createdAt": "2026-12-04T11:40:08.219Z",
-      "deviceId": "dev_mx8keqeb_2sd04l87",
-      "lastSubmittedAt": "2026-12-04T11:40:08.219Z"
-    },
-    {
       "nickname": "늘봄 이춘택",
       "solvedCount": 1232,
       "elo": 1032,
@@ -378,6 +369,15 @@
       "createdAt": "2026-12-01T01:44:39.611Z",
       "deviceId": "dev_mq93t4fy_pk4a5697",
       "lastSubmittedAt": "2026-12-01T01:44:39.611Z"
+    },
+    {
+      "nickname": "은수",
+      "solvedCount": 306,
+      "elo": 1025,
+      "streakCurrent": 1,
+      "deviceId": "dev_mx8keqeb_2sd04l87",
+      "lastSubmittedAt": "2026-12-04T11:40:36.551Z",
+      "createdAt": "2026-12-04T11:40:36.551Z"
     },
     {
       "nickname": "뚱우뚱우",
@@ -465,9 +465,9 @@
       "solvedCount": 1613,
       "elo": 891,
       "streakCurrent": 2,
+      "createdAt": "2026-12-04T11:40:32.592Z",
       "deviceId": "dev_mvra9pv3_kexd7rrm",
-      "lastSubmittedAt": "2026-12-04T11:40:32.592Z",
-      "createdAt": "2026-12-04T11:40:32.592Z"
+      "lastSubmittedAt": "2026-12-04T11:40:32.592Z"
     },
     {
       "nickname": "유이",
