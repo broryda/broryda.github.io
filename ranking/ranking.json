@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T10:44:15.327Z",
+  "updatedAt": "2026-12-10T10:44:22.680Z",
   "entries": [
     {
       "nickname": "사활의신",
@@ -414,15 +414,6 @@
       "createdAt": "2026-12-06T12:25:03.631Z",
       "deviceId": "dev_msd4mwsb_jq6z9iay",
       "lastSubmittedAt": "2026-12-06T12:25:03.631Z"
-    },
-    {
-      "nickname": "사용자",
-      "solvedCount": 960,
-      "elo": 875,
-      "streakCurrent": 3,
-      "createdAt": "2026-12-10T10:06:38.365Z",
-      "deviceId": "dev_mw2jsmv8_l9nwzuxo",
-      "lastSubmittedAt": "2026-12-10T10:06:38.365Z"
     },
     {
       "nickname": "유이",
@@ -1131,9 +1122,9 @@
       "solvedCount": 124,
       "elo": 300,
       "streakCurrent": 2,
+      "createdAt": "2026-12-10T10:44:14.828Z",
       "deviceId": "dev_mxfhneis_y6gw3dcn",
-      "lastSubmittedAt": "2026-12-10T10:44:14.828Z",
-      "createdAt": "2026-12-10T10:44:14.828Z"
+      "lastSubmittedAt": "2026-12-10T10:44:14.828Z"
     },
     {
       "nickname": "사용자",
@@ -1359,6 +1350,15 @@
       "createdAt": "2026-12-09T03:29:08.420Z",
       "deviceId": "dev_mxfkk2f1_9qpawuem",
       "lastSubmittedAt": "2026-12-09T03:29:08.420Z"
+    },
+    {
+      "nickname": "사용자",
+      "solvedCount": 0,
+      "elo": 300,
+      "streakCurrent": 0,
+      "deviceId": "dev_mw2jsmv8_l9nwzuxo",
+      "lastSubmittedAt": "2026-12-10T10:44:21.369Z",
+      "createdAt": "2026-12-10T10:44:21.369Z"
     },
     {
       "nickname": "Joayes",
