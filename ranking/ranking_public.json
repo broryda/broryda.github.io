@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T08:29:03.315Z",
+  "updatedAt": "2026-12-11T08:29:13.527Z",
   "entries": [
     {
       "nickname": "사활의신",
@@ -254,18 +254,18 @@
       "createdAt": "2026-12-09T13:18:03.471Z"
     },
     {
+      "nickname": "사용자",
+      "solvedCount": 1583,
+      "elo": 1039,
+      "streakCurrent": 5,
+      "createdAt": "2026-12-11T08:29:12.197Z"
+    },
+    {
       "nickname": "박경환",
       "solvedCount": 6,
       "elo": 1036,
       "streakCurrent": 1,
       "createdAt": "2026-06-20T14:12:07Z"
-    },
-    {
-      "nickname": "사용자",
-      "solvedCount": 1582,
-      "elo": 1030,
-      "streakCurrent": 5,
-      "createdAt": "2026-12-11T08:29:03.040Z"
     },
     {
       "nickname": "은수",
@@ -450,13 +450,6 @@
       "createdAt": "2026-12-08T13:04:55.621Z"
     },
     {
-      "nickname": "김도은",
-      "solvedCount": 4465,
-      "elo": 580,
-      "streakCurrent": 11,
-      "createdAt": "2026-12-11T08:28:59.311Z"
-    },
-    {
       "nickname": "츄우",
       "solvedCount": 751,
       "elo": 573,
@@ -469,6 +462,13 @@
       "elo": 572,
       "streakCurrent": 5,
       "createdAt": "2026-12-10T20:07:30.184Z"
+    },
+    {
+      "nickname": "김도은",
+      "solvedCount": 4465,
+      "elo": 568,
+      "streakCurrent": 11,
+      "createdAt": "2026-12-11T08:29:10.453Z"
     },
     {
       "nickname": "예정파파",
