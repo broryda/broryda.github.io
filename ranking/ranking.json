@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T15:35:38.253Z",
+  "updatedAt": "2026-12-11T16:11:00.056Z",
   "entries": [
     {
       "nickname": "사활의신",
@@ -596,15 +596,6 @@
       "lastSubmittedAt": "2026-12-08T13:04:55.621Z"
     },
     {
-      "nickname": "펭윙",
-      "solvedCount": 830,
-      "elo": 587,
-      "streakCurrent": 1,
-      "createdAt": "2026-12-11T15:23:24.455Z",
-      "deviceId": "dev_mwlh56xk_e9nt4cfk",
-      "lastSubmittedAt": "2026-12-11T15:23:24.455Z"
-    },
-    {
       "nickname": "김도은",
       "solvedCount": 4478,
       "elo": 576,
@@ -612,6 +603,15 @@
       "createdAt": "2026-12-11T10:01:44.858Z",
       "deviceId": "dev_mvrmu9fr_3jmc4wj4",
       "lastSubmittedAt": "2026-12-11T10:01:44.858Z"
+    },
+    {
+      "nickname": "펭윙",
+      "solvedCount": 830,
+      "elo": 575,
+      "streakCurrent": 1,
+      "deviceId": "dev_mwlh56xk_e9nt4cfk",
+      "lastSubmittedAt": "2026-12-11T16:10:59.020Z",
+      "createdAt": "2026-12-11T16:10:59.020Z"
     },
     {
       "nickname": "츄우",
@@ -699,9 +699,9 @@
       "solvedCount": 573,
       "elo": 425,
       "streakCurrent": 7,
+      "createdAt": "2026-12-11T15:35:37.683Z",
       "deviceId": "dev_mv7dn6xo_9x8664wg",
-      "lastSubmittedAt": "2026-12-11T15:35:37.683Z",
-      "createdAt": "2026-12-11T15:35:37.683Z"
+      "lastSubmittedAt": "2026-12-11T15:35:37.683Z"
     },
     {
       "nickname": "키즈바둑3",
