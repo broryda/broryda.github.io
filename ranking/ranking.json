@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T12:42:29.944Z",
+  "updatedAt": "2026-12-12T12:50:01.381Z",
   "entries": [
     {
       "nickname": "사활의신",
@@ -60,9 +60,9 @@
       "solvedCount": 2922,
       "elo": 2126,
       "streakCurrent": 5,
+      "createdAt": "2026-12-12T12:42:29.730Z",
       "deviceId": "dev_mp9autn7_tr3eb4pq",
-      "lastSubmittedAt": "2026-12-12T12:42:29.730Z",
-      "createdAt": "2026-12-12T12:42:29.730Z"
+      "lastSubmittedAt": "2026-12-12T12:42:29.730Z"
     },
     {
       "nickname": "호랑이",
@@ -675,15 +675,6 @@
       "createdAt": "2026-12-10T12:08:46.387Z",
       "deviceId": "dev_mwed92xc_z9z07yip",
       "lastSubmittedAt": "2026-12-10T12:08:46.387Z"
-    },
-    {
-      "nickname": "졸린곰",
-      "solvedCount": 559,
-      "elo": 468,
-      "streakCurrent": 1,
-      "createdAt": "2026-12-12T02:18:37.236Z",
-      "deviceId": "dev_mxj8a4br_upimyp4h",
-      "lastSubmittedAt": "2026-12-12T02:18:37.236Z"
     },
     {
       "nickname": "짱아",
@@ -1458,6 +1449,15 @@
       "createdAt": "2026-12-12T01:57:21.133Z",
       "deviceId": "dev_mxjrlkmb_ebt3yr9p",
       "lastSubmittedAt": "2026-12-12T01:57:21.133Z"
+    },
+    {
+      "nickname": "졸린곰",
+      "solvedCount": 0,
+      "elo": 300,
+      "streakCurrent": 0,
+      "deviceId": "dev_mxj8a4br_upimyp4h",
+      "lastSubmittedAt": "2026-12-12T12:50:00.073Z",
+      "createdAt": "2026-12-12T12:50:00.073Z"
     },
     {
       "nickname": "Joayes",
