@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T04:00:06.219Z",
+  "updatedAt": "2026-12-12T04:00:08.111Z",
   "entries": [
     {
       "nickname": "사활의신",
@@ -1298,15 +1298,6 @@
       "lastSubmittedAt": "2026-12-10T19:48:51.077Z"
     },
     {
-      "nickname": "귀욤이",
-      "solvedCount": 33,
-      "elo": 300,
-      "streakCurrent": 1,
-      "createdAt": "2026-12-07T09:26:05.089Z",
-      "deviceId": "dev_mxcu6nu8_3b2xzem5",
-      "lastSubmittedAt": "2026-12-07T09:26:05.089Z"
-    },
-    {
       "nickname": "바둑이",
       "solvedCount": 30,
       "elo": 300,
@@ -1485,6 +1476,15 @@
       "createdAt": "2026-12-12T01:57:21.133Z",
       "deviceId": "dev_mxjrlkmb_ebt3yr9p",
       "lastSubmittedAt": "2026-12-12T01:57:21.133Z"
+    },
+    {
+      "nickname": "귀욤이",
+      "solvedCount": 0,
+      "elo": 300,
+      "streakCurrent": 0,
+      "deviceId": "dev_mxcu6nu8_3b2xzem5",
+      "lastSubmittedAt": "2026-12-12T04:00:07.433Z",
+      "createdAt": "2026-12-12T04:00:07.433Z"
     },
     {
       "nickname": "Joayes",
