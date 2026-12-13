@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T13:12:24.584Z",
+  "updatedAt": "2026-12-13T13:12:35.348Z",
   "entries": [
     {
       "nickname": "사활의신",
@@ -1344,6 +1344,15 @@
     },
     {
       "nickname": "사용자",
+      "solvedCount": 5,
+      "elo": 300,
+      "streakCurrent": 1,
+      "deviceId": "dev_mxlv3bfx_w09qcfbo",
+      "lastSubmittedAt": "2026-12-13T13:12:34.139Z",
+      "createdAt": "2026-12-13T13:12:34.139Z"
+    },
+    {
+      "nickname": "사용자",
       "solvedCount": 4,
       "elo": 300,
       "streakCurrent": 1,
@@ -1359,15 +1368,6 @@
       "createdAt": "2026-12-13T03:20:12.314Z",
       "deviceId": "dev_mxl9m3mq_2551psis",
       "lastSubmittedAt": "2026-12-13T03:20:12.314Z"
-    },
-    {
-      "nickname": "사용자",
-      "solvedCount": 4,
-      "elo": 300,
-      "streakCurrent": 1,
-      "deviceId": "dev_mxlv3bfx_w09qcfbo",
-      "lastSubmittedAt": "2026-12-13T13:12:23.350Z",
-      "createdAt": "2026-12-13T13:12:23.350Z"
     },
     {
       "nickname": "류재욱",
