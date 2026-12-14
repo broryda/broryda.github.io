@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T08:54:38.041Z",
+  "updatedAt": "2026-12-14T08:54:41.947Z",
   "entries": [
     {
       "nickname": "사활의신",
@@ -1100,6 +1100,15 @@
       "lastSubmittedAt": "2026-12-13T14:09:11.368Z"
     },
     {
+      "nickname": "뚜벅이 바둑",
+      "solvedCount": 169,
+      "elo": 300,
+      "streakCurrent": 1,
+      "deviceId": "dev_mxgtbyww_awga45gq",
+      "lastSubmittedAt": "2026-12-14T08:54:41.595Z",
+      "createdAt": "2026-12-14T08:54:41.595Z"
+    },
+    {
       "nickname": "사용자",
       "solvedCount": 168,
       "elo": 300,
@@ -1107,15 +1116,6 @@
       "createdAt": "2026-12-08T03:11:01.300Z",
       "deviceId": "dev_mwso2nut_2223uuvp",
       "lastSubmittedAt": "2026-12-08T03:11:01.300Z"
-    },
-    {
-      "nickname": "뚜벅이 바둑",
-      "solvedCount": 168,
-      "elo": 300,
-      "streakCurrent": 1,
-      "createdAt": "2026-12-14T08:54:12.651Z",
-      "deviceId": "dev_mxgtbyww_awga45gq",
-      "lastSubmittedAt": "2026-12-14T08:54:12.651Z"
     },
     {
       "nickname": "펭귄",
@@ -1275,9 +1275,9 @@
       "solvedCount": 21,
       "elo": 300,
       "streakCurrent": 1,
+      "createdAt": "2026-12-14T08:54:37.689Z",
       "deviceId": "dev_mxn1bjdg_43545sxz",
-      "lastSubmittedAt": "2026-12-14T08:54:37.689Z",
-      "createdAt": "2026-12-14T08:54:37.689Z"
+      "lastSubmittedAt": "2026-12-14T08:54:37.689Z"
     },
     {
       "nickname": "송하",
