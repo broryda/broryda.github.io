@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T10:10:29.684Z",
+  "updatedAt": "2026-12-14T10:10:37.608Z",
   "entries": [
     {
       "nickname": "넘버원가드",
@@ -1038,6 +1038,13 @@
       "createdAt": "2026-12-08T23:13:37.837Z"
     },
     {
+      "nickname": "바둑",
+      "solvedCount": 5,
+      "elo": 300,
+      "streakCurrent": 1,
+      "createdAt": "2026-12-14T10:10:37.363Z"
+    },
+    {
       "nickname": "사용자",
       "solvedCount": 4,
       "elo": 300,
@@ -1050,13 +1057,6 @@
       "elo": 300,
       "streakCurrent": 1,
       "createdAt": "2026-12-13T03:20:12.314Z"
-    },
-    {
-      "nickname": "바둑",
-      "solvedCount": 4,
-      "elo": 300,
-      "streakCurrent": 1,
-      "createdAt": "2026-12-14T10:10:29.397Z"
     },
     {
       "nickname": "사용자",
