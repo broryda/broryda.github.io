@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T06:01:58.879Z",
+  "updatedAt": "2026-12-14T06:02:25.596Z",
   "entries": [
     {
       "nickname": "사활의신",
@@ -297,15 +297,6 @@
       "createdAt": "2026-12-12T04:58:07.711Z",
       "deviceId": "dev_mpvuzruv_j8vrn5n3",
       "lastSubmittedAt": "2026-12-12T04:58:07.711Z"
-    },
-    {
-      "nickname": "임공지능",
-      "solvedCount": 5329,
-      "elo": 1151,
-      "streakCurrent": 63,
-      "createdAt": "2026-12-13T12:39:57.882Z",
-      "deviceId": "dev_mv4uvops_w5fe8vc3",
-      "lastSubmittedAt": "2026-12-13T12:39:57.882Z"
     },
     {
       "nickname": "사용자",
@@ -843,9 +834,9 @@
       "solvedCount": 2802,
       "elo": 300,
       "streakCurrent": 1,
+      "createdAt": "2026-12-14T06:01:58.079Z",
       "deviceId": "dev_mwd2b9nt_tqoaqpp2",
-      "lastSubmittedAt": "2026-12-14T06:01:58.079Z",
-      "createdAt": "2026-12-14T06:01:58.079Z"
+      "lastSubmittedAt": "2026-12-14T06:01:58.079Z"
     },
     {
       "nickname": "박주원",
@@ -1485,6 +1476,15 @@
       "createdAt": "2026-12-12T17:47:47.593Z",
       "deviceId": "dev_mxkpjupp_amus3zof",
       "lastSubmittedAt": "2026-12-12T17:47:47.593Z"
+    },
+    {
+      "nickname": "임공지능",
+      "solvedCount": 0,
+      "elo": 300,
+      "streakCurrent": 0,
+      "deviceId": "dev_mv4uvops_w5fe8vc3",
+      "lastSubmittedAt": "2026-12-14T06:02:25.414Z",
+      "createdAt": "2026-12-14T06:02:25.414Z"
     },
     {
       "nickname": "Joayes",
