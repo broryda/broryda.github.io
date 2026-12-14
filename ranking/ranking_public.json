@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T10:20:36.972Z",
+  "updatedAt": "2026-12-14T10:20:43.472Z",
   "entries": [
     {
       "nickname": "넘버원가드",
@@ -639,6 +639,13 @@
       "createdAt": "2026-12-12T00:50:29.411Z"
     },
     {
+      "nickname": "1급입니다",
+      "solvedCount": 1,
+      "elo": 310,
+      "streakCurrent": 1,
+      "createdAt": "2026-12-14T10:20:41.269Z"
+    },
+    {
       "nickname": "키즈바둑8",
       "solvedCount": 159,
       "elo": 303,
@@ -969,10 +976,10 @@
     },
     {
       "nickname": "바둑",
-      "solvedCount": 44,
+      "solvedCount": 45,
       "elo": 300,
       "streakCurrent": 1,
-      "createdAt": "2026-12-14T10:16:54.640Z"
+      "createdAt": "2026-12-14T10:20:43.026Z"
     },
     {
       "nickname": "사용자",
@@ -1162,13 +1169,6 @@
       "elo": 300,
       "streakCurrent": 0,
       "createdAt": "2026-12-14T09:22:41.768Z"
-    },
-    {
-      "nickname": "1급입니다",
-      "solvedCount": 0,
-      "elo": 300,
-      "streakCurrent": 0,
-      "createdAt": "2026-12-14T10:20:34.935Z"
     },
     {
       "nickname": "Joayes",
