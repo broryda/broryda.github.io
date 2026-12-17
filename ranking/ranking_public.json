@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T19:25:01.570Z",
+  "updatedAt": "2026-12-17T20:42:05.921Z",
   "entries": [
     {
       "nickname": "npa",
@@ -940,13 +940,6 @@
       "createdAt": "2026-12-17T03:40:58.668Z"
     },
     {
-      "nickname": "바둑이",
-      "solvedCount": 114,
-      "elo": 300,
-      "streakCurrent": 1,
-      "createdAt": "2026-12-17T03:23:38.575Z"
-    },
-    {
       "nickname": "사용자",
       "solvedCount": 113,
       "elo": 300,
@@ -1043,13 +1036,6 @@
       "elo": 300,
       "streakCurrent": 1,
       "createdAt": "2026-12-17T03:09:45.202Z"
-    },
-    {
-      "nickname": "사용자후추",
-      "solvedCount": 39,
-      "elo": 300,
-      "streakCurrent": 1,
-      "createdAt": "2026-12-10T19:48:51.077Z"
     },
     {
       "nickname": "사용자",
@@ -1260,6 +1246,13 @@
       "elo": 300,
       "streakCurrent": 0,
       "createdAt": "2026-12-16T18:23:35.754Z"
+    },
+    {
+      "nickname": "바둑이",
+      "solvedCount": 0,
+      "elo": 300,
+      "streakCurrent": 0,
+      "createdAt": "2026-12-17T20:42:03.790Z"
     },
     {
       "nickname": "Joayes",
