@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T19:25:01.570Z",
+  "updatedAt": "2026-12-17T20:42:05.921Z",
   "entries": [
     {
       "nickname": "npa",
@@ -1208,15 +1208,6 @@
       "lastSubmittedAt": "2026-12-17T03:40:58.668Z"
     },
     {
-      "nickname": "바둑이",
-      "solvedCount": 114,
-      "elo": 300,
-      "streakCurrent": 1,
-      "createdAt": "2026-12-17T03:23:38.575Z",
-      "deviceId": "dev_mxqqodkw_9oy4ocsm",
-      "lastSubmittedAt": "2026-12-17T03:23:38.575Z"
-    },
-    {
       "nickname": "사용자",
       "solvedCount": 113,
       "elo": 300,
@@ -1293,9 +1284,9 @@
       "solvedCount": 67,
       "elo": 300,
       "streakCurrent": 1,
+      "createdAt": "2026-12-17T19:25:00.860Z",
       "deviceId": "dev_mxrwfjra_qlmxxlx0",
-      "lastSubmittedAt": "2026-12-17T19:25:00.860Z",
-      "createdAt": "2026-12-17T19:25:00.860Z"
+      "lastSubmittedAt": "2026-12-17T19:25:00.860Z"
     },
     {
       "nickname": "금금",
@@ -1341,15 +1332,6 @@
       "createdAt": "2026-12-17T03:09:45.202Z",
       "deviceId": "dev_mxqyp6d2_ftkl0jpc",
       "lastSubmittedAt": "2026-12-17T03:09:45.202Z"
-    },
-    {
-      "nickname": "사용자후추",
-      "solvedCount": 39,
-      "elo": 300,
-      "streakCurrent": 1,
-      "createdAt": "2026-12-10T19:48:51.077Z",
-      "deviceId": "dev_murhipgf_sstim8xp",
-      "lastSubmittedAt": "2026-12-10T19:48:51.077Z"
     },
     {
       "nickname": "사용자",
@@ -1620,6 +1602,15 @@
       "createdAt": "2026-12-16T18:23:35.754Z",
       "deviceId": "dev_mxqglarr_2ftqtebt",
       "lastSubmittedAt": "2026-12-16T18:23:35.754Z"
+    },
+    {
+      "nickname": "바둑이",
+      "solvedCount": 0,
+      "elo": 300,
+      "streakCurrent": 0,
+      "deviceId": "dev_mxqqodkw_9oy4ocsm",
+      "lastSubmittedAt": "2026-12-17T20:42:03.790Z",
+      "createdAt": "2026-12-17T20:42:03.790Z"
     },
     {
       "nickname": "Joayes",
