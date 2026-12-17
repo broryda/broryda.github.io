@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T07:33:15.663Z",
+  "updatedAt": "2026-12-17T07:33:15.665Z",
   "entries": [
     {
       "nickname": "npa",
@@ -1577,15 +1577,6 @@
       "lastSubmittedAt": "2026-12-16T18:23:35.754Z"
     },
     {
-      "nickname": "kangs",
-      "solvedCount": 0,
-      "elo": 300,
-      "streakCurrent": 0,
-      "deviceId": "dev_mxif2ezh_fysw4kg8",
-      "lastSubmittedAt": "2026-12-17T07:33:14.656Z",
-      "createdAt": "2026-12-17T07:33:14.656Z"
-    },
-    {
       "nickname": "Joayes",
       "solvedCount": 1488,
       "elo": 298,
@@ -1674,6 +1665,15 @@
       "createdAt": "2026-12-14T15:37:08.940Z",
       "deviceId": "dev_msgp857p_h1ngl7zh",
       "lastSubmittedAt": "2026-12-14T15:37:08.940Z"
+    },
+    {
+      "nickname": "kangs",
+      "solvedCount": 37,
+      "elo": 248,
+      "streakCurrent": 1,
+      "deviceId": "dev_mxif2ezh_fysw4kg8",
+      "lastSubmittedAt": "2026-12-17T07:33:14.904Z",
+      "createdAt": "2026-12-17T07:33:14.904Z"
     }
   ]
 }
