@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T04:51:19.255Z",
+  "updatedAt": "2026-12-17T04:51:19.259Z",
   "entries": [
     {
       "nickname": "npa",
@@ -878,6 +878,13 @@
     },
     {
       "nickname": "사용자",
+      "solvedCount": 315,
+      "elo": 300,
+      "streakCurrent": 3,
+      "createdAt": "2026-12-17T04:51:19.037Z"
+    },
+    {
+      "nickname": "사용자",
       "solvedCount": 308,
       "elo": 300,
       "streakCurrent": 10,
@@ -1232,13 +1239,6 @@
       "elo": 300,
       "streakCurrent": 0,
       "createdAt": "2026-12-16T18:23:35.754Z"
-    },
-    {
-      "nickname": "사용자",
-      "solvedCount": 0,
-      "elo": 300,
-      "streakCurrent": 0,
-      "createdAt": "2026-12-17T04:51:18.878Z"
     },
     {
       "nickname": "Joayes",
