@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T13:59:02.685Z",
+  "updatedAt": "2026-12-17T13:59:29.564Z",
   "entries": [
     {
       "nickname": "npa",
@@ -294,9 +294,9 @@
       "solvedCount": 1262,
       "elo": 1029,
       "streakCurrent": 2,
+      "createdAt": "2026-12-17T13:59:01.819Z",
       "deviceId": "dev_mwg0wgjb_cehyxlal",
-      "lastSubmittedAt": "2026-12-17T13:59:01.819Z",
-      "createdAt": "2026-12-17T13:59:01.819Z"
+      "lastSubmittedAt": "2026-12-17T13:59:01.819Z"
     },
     {
       "nickname": "은수",
@@ -416,15 +416,6 @@
       "lastSubmittedAt": "2026-12-14T15:56:40.488Z"
     },
     {
-      "nickname": "김혁건",
-      "solvedCount": 2711,
-      "elo": 841,
-      "streakCurrent": 4,
-      "createdAt": "2026-12-17T13:59:02.833Z",
-      "deviceId": "dev_mwf6z15y_72gtb129",
-      "lastSubmittedAt": "2026-12-17T13:59:02.833Z"
-    },
-    {
       "nickname": "가대대",
       "solvedCount": 61,
       "elo": 839,
@@ -432,6 +423,15 @@
       "createdAt": "2026-12-15T03:33:50.897Z",
       "deviceId": "dev_mxo0kezh_ntzql009",
       "lastSubmittedAt": "2026-12-15T03:33:50.897Z"
+    },
+    {
+      "nickname": "김혁건",
+      "solvedCount": 2712,
+      "elo": 835,
+      "streakCurrent": 4,
+      "deviceId": "dev_mwf6z15y_72gtb129",
+      "lastSubmittedAt": "2026-12-17T13:59:29.378Z",
+      "createdAt": "2026-12-17T13:59:29.378Z"
     },
     {
       "nickname": "김범준이sports중계방송t비",
