@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T03:07:41.835Z",
+  "updatedAt": "2026-12-20T03:30:14.925Z",
   "entries": [
     {
       "nickname": "사활의신",
@@ -196,13 +196,6 @@
       "elo": 1191,
       "streakCurrent": 1,
       "createdAt": "2026-12-20T03:03:35.700Z"
-    },
-    {
-      "nickname": "임공지능",
-      "solvedCount": 5367,
-      "elo": 1138,
-      "streakCurrent": 70,
-      "createdAt": "2026-12-19T15:30:28.522Z"
     },
     {
       "nickname": "황기익",
@@ -1105,13 +1098,6 @@
       "solvedCount": 4,
       "elo": 300,
       "streakCurrent": 1,
-      "createdAt": "2026-12-13T03:20:12.314Z"
-    },
-    {
-      "nickname": "사용자",
-      "solvedCount": 4,
-      "elo": 300,
-      "streakCurrent": 1,
       "createdAt": "2026-12-15T01:07:24.660Z"
     },
     {
@@ -1183,6 +1169,13 @@
       "elo": 300,
       "streakCurrent": 0,
       "createdAt": "2026-12-20T01:50:30.628Z"
+    },
+    {
+      "nickname": "임공지능",
+      "solvedCount": 0,
+      "elo": 300,
+      "streakCurrent": 0,
+      "createdAt": "2026-12-20T03:30:12.522Z"
     },
     {
       "nickname": "Joayes",
