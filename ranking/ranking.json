@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T04:26:19.657Z",
+  "updatedAt": "2026-12-20T04:49:56.819Z",
   "entries": [
     {
       "nickname": "사활의신",
@@ -582,9 +582,9 @@
       "solvedCount": 220,
       "elo": 538,
       "streakCurrent": 1,
+      "createdAt": "2026-12-20T04:26:18.790Z",
       "deviceId": "dev_mt8akpkx_7d2x5et3",
-      "lastSubmittedAt": "2026-12-20T04:26:18.790Z",
-      "createdAt": "2026-12-20T04:26:18.790Z"
+      "lastSubmittedAt": "2026-12-20T04:26:18.790Z"
     },
     {
       "nickname": "바둑",
@@ -1017,15 +1017,6 @@
       "createdAt": "2026-12-18T09:16:22.135Z",
       "deviceId": "dev_mprnlsa4_vweai6tc",
       "lastSubmittedAt": "2026-12-18T09:16:22.135Z"
-    },
-    {
-      "nickname": "전예성  frznyttuutk",
-      "solvedCount": 550,
-      "elo": 300,
-      "streakCurrent": 1,
-      "createdAt": "2026-12-16T10:50:37.587Z",
-      "deviceId": "dev_mwqfwz65_8lpjivl2",
-      "lastSubmittedAt": "2026-12-16T10:50:37.587Z"
     },
     {
       "nickname": "사용자",
@@ -1512,6 +1503,15 @@
       "createdAt": "2026-12-20T01:50:30.628Z",
       "deviceId": "dev_mxv6vlcz_jpqlj6v0",
       "lastSubmittedAt": "2026-12-20T01:50:30.628Z"
+    },
+    {
+      "nickname": "전예성  frznyttuutk",
+      "solvedCount": 0,
+      "elo": 300,
+      "streakCurrent": 0,
+      "deviceId": "dev_mwqfwz65_8lpjivl2",
+      "lastSubmittedAt": "2026-12-20T04:49:22.027Z",
+      "createdAt": "2026-12-20T04:49:22.027Z"
     },
     {
       "nickname": "Joayes",
