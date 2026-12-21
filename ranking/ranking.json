@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T00:02:01.085Z",
+  "updatedAt": "2026-12-21T00:33:42.070Z",
   "entries": [
     {
       "nickname": "사활의신",
@@ -495,15 +495,6 @@
       "createdAt": "2026-12-16T06:35:18.325Z",
       "deviceId": "dev_mvrqm7lk_ydpf0jcv",
       "lastSubmittedAt": "2026-12-16T06:35:18.325Z"
-    },
-    {
-      "nickname": "펭윙",
-      "solvedCount": 1038,
-      "elo": 706,
-      "streakCurrent": 9,
-      "createdAt": "2026-12-20T02:14:13.449Z",
-      "deviceId": "dev_mwlh56xk_e9nt4cfk",
-      "lastSubmittedAt": "2026-12-20T02:14:13.449Z"
     },
     {
       "nickname": "체오장바",
@@ -1068,9 +1059,9 @@
       "solvedCount": 424,
       "elo": 300,
       "streakCurrent": 8,
+      "createdAt": "2026-12-21T00:02:00.259Z",
       "deviceId": "dev_mxgtbyww_awga45gq",
-      "lastSubmittedAt": "2026-12-21T00:02:00.259Z",
-      "createdAt": "2026-12-21T00:02:00.259Z"
+      "lastSubmittedAt": "2026-12-21T00:02:00.259Z"
     },
     {
       "nickname": "백수협회장",
@@ -1467,6 +1458,15 @@
       "createdAt": "2026-12-20T11:23:59.638Z",
       "deviceId": "dev_mxvrd3pv_96pf9q10",
       "lastSubmittedAt": "2026-12-20T11:23:59.638Z"
+    },
+    {
+      "nickname": "펭윙",
+      "solvedCount": 0,
+      "elo": 300,
+      "streakCurrent": 0,
+      "deviceId": "dev_mwlh56xk_e9nt4cfk",
+      "lastSubmittedAt": "2026-12-21T00:33:40.022Z",
+      "createdAt": "2026-12-21T00:33:40.022Z"
     },
     {
       "nickname": "Joayes",
