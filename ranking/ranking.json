@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T12:04:50.660Z",
+  "updatedAt": "2026-12-23T12:04:56.532Z",
   "entries": [
     {
       "nickname": "사활의신",
@@ -369,15 +369,6 @@
       "createdAt": "2026-12-20T02:58:02.979Z",
       "deviceId": "dev_mwrtw25q_c8y3r8lz",
       "lastSubmittedAt": "2026-12-20T02:58:02.979Z"
-    },
-    {
-      "nickname": "사용자",
-      "solvedCount": 986,
-      "elo": 879,
-      "streakCurrent": 16,
-      "createdAt": "2026-12-23T10:35:38.516Z",
-      "deviceId": "dev_mw2jsmv8_l9nwzuxo",
-      "lastSubmittedAt": "2026-12-23T10:35:38.516Z"
     },
     {
       "nickname": "김범준이sports중계방송t비",
@@ -1325,13 +1316,22 @@
       "lastSubmittedAt": "2026-12-21T07:47:27.330Z"
     },
     {
+      "nickname": "사용자",
+      "solvedCount": 0,
+      "elo": 300,
+      "streakCurrent": 0,
+      "deviceId": "dev_mw2jsmv8_l9nwzuxo",
+      "lastSubmittedAt": "2026-12-23T12:04:55.502Z",
+      "createdAt": "2026-12-23T12:04:55.502Z"
+    },
+    {
       "nickname": "Joayes",
       "solvedCount": 2204,
       "elo": 298,
       "streakCurrent": 15,
+      "createdAt": "2026-12-23T12:04:50.541Z",
       "deviceId": "dev_mxg5c3q0_bpanh3en",
-      "lastSubmittedAt": "2026-12-23T12:04:50.541Z",
-      "createdAt": "2026-12-23T12:04:50.541Z"
+      "lastSubmittedAt": "2026-12-23T12:04:50.541Z"
     },
     {
       "nickname": "용의휘파람",
