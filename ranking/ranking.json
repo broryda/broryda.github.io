@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T14:28:47.023Z",
+  "updatedAt": "2026-12-23T14:38:50.825Z",
   "entries": [
     {
       "nickname": "사활의신",
@@ -567,15 +567,6 @@
       "createdAt": "2026-12-20T10:47:42.830Z",
       "deviceId": "dev_mue6206m_yfjgr7jt",
       "lastSubmittedAt": "2026-12-20T10:47:42.830Z"
-    },
-    {
-      "nickname": "쎈돌이",
-      "solvedCount": 4626,
-      "elo": 484,
-      "streakCurrent": 14,
-      "createdAt": "2026-12-21T14:29:39.682Z",
-      "deviceId": "dev_mw8ftqrq_jyr3wgfu",
-      "lastSubmittedAt": "2026-12-21T14:29:39.682Z"
     },
     {
       "nickname": "Ai안경빨 뽀로로",
@@ -1307,6 +1298,15 @@
       "lastSubmittedAt": "2026-12-23T13:20:15.372Z"
     },
     {
+      "nickname": "쎈돌이",
+      "solvedCount": 0,
+      "elo": 300,
+      "streakCurrent": 0,
+      "deviceId": "dev_mw8ftqrq_jyr3wgfu",
+      "lastSubmittedAt": "2026-12-23T14:38:49.110Z",
+      "createdAt": "2026-12-23T14:38:49.110Z"
+    },
+    {
       "nickname": "Joayes",
       "solvedCount": 2248,
       "elo": 298,
@@ -1365,9 +1365,9 @@
       "solvedCount": 1115,
       "elo": 290,
       "streakCurrent": 3,
+      "createdAt": "2026-12-23T14:28:46.168Z",
       "deviceId": "dev_mw2nl7r5_7oah5nix",
-      "lastSubmittedAt": "2026-12-23T14:28:46.168Z",
-      "createdAt": "2026-12-23T14:28:46.168Z"
+      "lastSubmittedAt": "2026-12-23T14:28:46.168Z"
     },
     {
       "nickname": "둥이",
