@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T06:10:51.551Z",
+  "updatedAt": "2026-12-24T06:10:55.985Z",
   "entries": [
     {
       "nickname": "사활의신",
@@ -378,15 +378,6 @@
       "createdAt": "2026-12-24T02:56:15.200Z",
       "deviceId": "dev_mw2jsmv8_l9nwzuxo",
       "lastSubmittedAt": "2026-12-24T02:56:15.200Z"
-    },
-    {
-      "nickname": "그린",
-      "solvedCount": 1030,
-      "elo": 807,
-      "streakCurrent": 1,
-      "createdAt": "2026-12-24T06:07:33.788Z",
-      "deviceId": "dev_mwwy4rwq_ync4eqfr",
-      "lastSubmittedAt": "2026-12-24T06:07:33.788Z"
     },
     {
       "nickname": "김범준이sports중계방송t비",
@@ -1149,9 +1140,9 @@
       "solvedCount": 12,
       "elo": 300,
       "streakCurrent": 2,
+      "createdAt": "2026-12-24T06:10:50.917Z",
       "deviceId": "dev_my06x9x1_q4ahmpne",
-      "lastSubmittedAt": "2026-12-24T06:10:50.917Z",
-      "createdAt": "2026-12-24T06:10:50.917Z"
+      "lastSubmittedAt": "2026-12-24T06:10:50.917Z"
     },
     {
       "nickname": "하수탈출제발",
@@ -1251,6 +1242,15 @@
       "createdAt": "2026-12-23T13:20:15.372Z",
       "deviceId": "dev_my05u664_bgxnr8kw",
       "lastSubmittedAt": "2026-12-23T13:20:15.372Z"
+    },
+    {
+      "nickname": "그린",
+      "solvedCount": 0,
+      "elo": 300,
+      "streakCurrent": 0,
+      "deviceId": "dev_mwwy4rwq_ync4eqfr",
+      "lastSubmittedAt": "2026-12-24T06:10:56.563Z",
+      "createdAt": "2026-12-24T06:10:56.563Z"
     },
     {
       "nickname": "Joayes",
