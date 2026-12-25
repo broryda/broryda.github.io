@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T15:01:22.430Z",
+  "updatedAt": "2026-12-25T15:11:03.868Z",
   "entries": [
     {
       "nickname": "사활의신",
@@ -81,15 +81,6 @@
       "createdAt": "2026-12-25T06:02:01.201Z",
       "deviceId": "dev_mvkfngfn_u3ilhd82",
       "lastSubmittedAt": "2026-12-25T06:02:01.201Z"
-    },
-    {
-      "nickname": "김근영",
-      "solvedCount": 5984,
-      "elo": 1848,
-      "streakCurrent": 1,
-      "createdAt": "2026-12-24T13:09:23.677Z",
-      "deviceId": "dev_mogkdgdp_jlbz3my7",
-      "lastSubmittedAt": "2026-12-24T13:09:23.677Z"
     },
     {
       "nickname": "Broryda",
@@ -582,9 +573,9 @@
       "solvedCount": 4748,
       "elo": 484,
       "streakCurrent": 1,
+      "createdAt": "2026-12-25T15:01:22.056Z",
       "deviceId": "dev_mw8ftqrq_jyr3wgfu",
-      "lastSubmittedAt": "2026-12-25T15:01:22.056Z",
-      "createdAt": "2026-12-25T15:01:22.056Z"
+      "lastSubmittedAt": "2026-12-25T15:01:22.056Z"
     },
     {
       "nickname": "86세할아버지최후의끌어치기바둑",
@@ -1224,6 +1215,15 @@
       "createdAt": "2026-12-24T09:34:04.438Z",
       "deviceId": "dev_mxium4wv_7sune2q3",
       "lastSubmittedAt": "2026-12-24T09:34:04.438Z"
+    },
+    {
+      "nickname": "김근영",
+      "solvedCount": 0,
+      "elo": 300,
+      "streakCurrent": 0,
+      "deviceId": "dev_mogkdgdp_jlbz3my7",
+      "lastSubmittedAt": "2026-12-25T15:11:02.254Z",
+      "createdAt": "2026-12-25T15:11:02.254Z"
     },
     {
       "nickname": "Joayes",
