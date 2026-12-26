@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T07:06:31.671Z",
+  "updatedAt": "2026-12-26T07:06:39.277Z",
   "entries": [
     {
       "nickname": "사활의신",
@@ -74,15 +74,6 @@
       "lastSubmittedAt": "2026-12-25T06:02:01.201Z"
     },
     {
-      "nickname": "김근영",
-      "solvedCount": 6000,
-      "elo": 1833,
-      "streakCurrent": 1,
-      "createdAt": "2026-12-26T07:06:19.965Z",
-      "deviceId": "dev_mogkdgdp_jlbz3my7",
-      "lastSubmittedAt": "2026-12-26T07:06:19.965Z"
-    },
-    {
       "nickname": "Broryda",
       "solvedCount": 1421,
       "elo": 1831,
@@ -90,6 +81,15 @@
       "createdAt": "2026-12-25T07:50:31.857Z",
       "deviceId": "dev_mof9hb2m_sdn7dwu0",
       "lastSubmittedAt": "2026-12-25T07:50:31.857Z"
+    },
+    {
+      "nickname": "김근영",
+      "solvedCount": 6001,
+      "elo": 1822,
+      "streakCurrent": 1,
+      "deviceId": "dev_mogkdgdp_jlbz3my7",
+      "lastSubmittedAt": "2026-12-26T07:06:38.852Z",
+      "createdAt": "2026-12-26T07:06:38.852Z"
     },
     {
       "nickname": "전주양동일",
@@ -690,9 +690,9 @@
       "solvedCount": 145,
       "elo": 357,
       "streakCurrent": 2,
+      "createdAt": "2026-12-26T07:06:31.400Z",
       "deviceId": "dev_my2k400s_b4bp4s17",
-      "lastSubmittedAt": "2026-12-26T07:06:31.400Z",
-      "createdAt": "2026-12-26T07:06:31.400Z"
+      "lastSubmittedAt": "2026-12-26T07:06:31.400Z"
     },
     {
       "nickname": "키즈바둑8",
