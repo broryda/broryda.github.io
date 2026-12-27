@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T05:00:59.783Z",
+  "updatedAt": "2026-12-27T05:01:03.058Z",
   "entries": [
     {
       "nickname": "사활의신",
@@ -240,6 +240,13 @@
       "createdAt": "2026-12-24T06:23:43.489Z"
     },
     {
+      "nickname": "문국현",
+      "solvedCount": 5,
+      "elo": 1000,
+      "streakCurrent": 1,
+      "createdAt": "2026-12-27T03:59:28Z"
+    },
+    {
       "nickname": "장윤정",
       "solvedCount": 4,
       "elo": 1000,
@@ -252,13 +259,6 @@
       "elo": 1000,
       "streakCurrent": 0,
       "createdAt": "2026-06-19T23:08:46Z"
-    },
-    {
-      "nickname": "문국현",
-      "solvedCount": 0,
-      "elo": 1000,
-      "streakCurrent": 0,
-      "createdAt": "2026-12-27T03:59:28Z"
     },
     {
       "nickname": "사용자",
