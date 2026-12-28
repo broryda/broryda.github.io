@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T04:00:35.654Z",
+  "updatedAt": "2026-12-28T04:00:54.790Z",
   "entries": [
     {
       "nickname": "사활의신",
@@ -406,13 +406,6 @@
       "elo": 710,
       "streakCurrent": 1,
       "createdAt": "2026-12-27T04:13:48.320Z"
-    },
-    {
-      "nickname": "바둑이",
-      "solvedCount": 404,
-      "elo": 706,
-      "streakCurrent": 3,
-      "createdAt": "2026-12-24T04:20:59.916Z"
     },
     {
       "nickname": "사용자",
@@ -945,6 +938,13 @@
       "elo": 300,
       "streakCurrent": 0,
       "createdAt": "2026-12-28T02:10:24.186Z"
+    },
+    {
+      "nickname": "바둑이",
+      "solvedCount": 0,
+      "elo": 300,
+      "streakCurrent": 0,
+      "createdAt": "2026-12-28T04:00:52.945Z"
     },
     {
       "nickname": "Joayes",
