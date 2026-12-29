@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T08:06:45.916Z",
+  "updatedAt": "2026-12-29T08:06:50.966Z",
   "entries": [
     {
       "nickname": "사활의신",
@@ -506,15 +506,6 @@
       "lastSubmittedAt": "2026-12-28T22:15:18.789Z"
     },
     {
-      "nickname": "섭서비",
-      "solvedCount": 76,
-      "elo": 685,
-      "streakCurrent": 1,
-      "createdAt": "2026-12-29T08:06:32.674Z",
-      "deviceId": "dev_mwikujcb_yyapunsk",
-      "lastSubmittedAt": "2026-12-29T08:06:32.674Z"
-    },
-    {
       "nickname": "펭윙",
       "solvedCount": 1151,
       "elo": 681,
@@ -531,6 +522,15 @@
       "createdAt": "2026-12-27T00:05:46.495Z",
       "deviceId": "dev_mxq7bth1_ih8edmds",
       "lastSubmittedAt": "2026-12-27T00:05:46.495Z"
+    },
+    {
+      "nickname": "섭서비",
+      "solvedCount": 77,
+      "elo": 673,
+      "streakCurrent": 1,
+      "deviceId": "dev_mwikujcb_yyapunsk",
+      "lastSubmittedAt": "2026-12-29T08:06:50.425Z",
+      "createdAt": "2026-12-29T08:06:50.425Z"
     },
     {
       "nickname": "Ai안경빨 뽀로로",
@@ -1095,9 +1095,9 @@
       "solvedCount": 30,
       "elo": 300,
       "streakCurrent": 1,
+      "createdAt": "2026-12-29T08:06:45.917Z",
       "deviceId": "dev_my88h0rc_h2nsks3y",
-      "lastSubmittedAt": "2026-12-29T08:06:45.917Z",
-      "createdAt": "2026-12-29T08:06:45.917Z"
+      "lastSubmittedAt": "2026-12-29T08:06:45.917Z"
     },
     {
       "nickname": "미지코",
