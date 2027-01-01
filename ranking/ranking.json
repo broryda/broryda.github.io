@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T12:22:06.875Z",
+  "updatedAt": "2027-01-01T12:25:43.717Z",
   "entries": [
     {
       "nickname": "사활의신",
@@ -186,9 +186,9 @@
       "solvedCount": 9029,
       "elo": 1355,
       "streakCurrent": 140,
+      "createdAt": "2027-01-01T12:22:06.598Z",
       "deviceId": "dev_msra97wv_xvkquada",
-      "lastSubmittedAt": "2027-01-01T12:22:06.598Z",
-      "createdAt": "2027-01-01T12:22:06.598Z"
+      "lastSubmittedAt": "2027-01-01T12:22:06.598Z"
     },
     {
       "nickname": "임청하",
@@ -234,15 +234,6 @@
       "createdAt": "2026-12-27T06:15:46.874Z",
       "deviceId": "dev_mwxj0115_ln7v9odq",
       "lastSubmittedAt": "2026-12-27T06:15:46.874Z"
-    },
-    {
-      "nickname": "밐빵이수집가",
-      "solvedCount": 1510,
-      "elo": 1212,
-      "streakCurrent": 1,
-      "createdAt": "2026-12-30T12:15:02.503Z",
-      "deviceId": "dev_ms1trwqz_b1mue20y",
-      "lastSubmittedAt": "2026-12-30T12:15:02.503Z"
     },
     {
       "nickname": "일시정지",
@@ -1296,6 +1287,15 @@
       "createdAt": "2027-01-01T01:01:34.413Z",
       "deviceId": "dev_mq0f8yes_1jm79irv",
       "lastSubmittedAt": "2027-01-01T01:01:34.413Z"
+    },
+    {
+      "nickname": "밐빵이수집가",
+      "solvedCount": 0,
+      "elo": 300,
+      "streakCurrent": 0,
+      "deviceId": "dev_ms1trwqz_b1mue20y",
+      "lastSubmittedAt": "2027-01-01T12:25:42.189Z",
+      "createdAt": "2027-01-01T12:25:42.189Z"
     },
     {
       "nickname": "Joayes",
