@@ -1,232 +1,49 @@
 <!doctype html>
 <html lang="ko">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Baduk Study Hub</title>
-  <meta name="description" content="바둑 공부 링크, 일정, 자료를 한 곳에서 관리하는 개인 허브" />
-  <meta name="color-scheme" content="light dark" />
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='45' fill='%23000'/><circle cx='38' cy='42' r='9' fill='%23fff'/></svg>">
-  <!-- Tailwind (CDN) -->
-  <script src="https://cdn.tailwindcss.com"></script>
-  <script>
-    tailwind.config = {
-      theme: {
-        extend: {
-          fontFamily: { sans: ["Inter", "ui-sans-serif", "system-ui", "Apple SD Gothic Neo", "Noto Sans KR", "Segoe UI", "Helvetica", "Arial", "Apple Color Emoji", "Segoe UI Emoji"] },
-          colors: { brand: { 50: '#eef7ff', 100:'#daedff', 200:'#b6dbff', 300:'#88c4ff', 400:'#5aaaff', 500:'#378eff', 600:'#1f73f7', 700:'#165bd1', 800:'#154aa8', 900:'#163f85' } }
-        }
-      }
-    }
-  </script>
-
-</head>
-<body class="min-h-screen bg-gradient-to-b from-brand-50 to-white dark:from-slate-900 dark:to-slate-950 text-slate-800 dark:text-slate-100">
-  <header class="sticky top-0 z-30 backdrop-blur supports-[backdrop-filter]:bg-white/60 dark:supports-[backdrop-filter]:bg-slate-900/60 border-b border-slate-200/60 dark:border-slate-800">
-    <div class="mx-auto max-w-6xl px-4 py-3 flex items-center justify-between">
-      <a href="#" class="flex items-center gap-3">
-        <span class="inline-grid place-items-center w-9 h-9 rounded-full bg-slate-900 text-white dark:bg-white dark:text-slate-900 shadow">
-          ●
-        </span>
-        <div>
-          <h1 class="text-lg font-bold leading-tight">Baduk Study Hub</h1>
-        </div>
-      </a>
-      <nav class="hidden sm:flex gap-2" aria-label="주 메뉴">
-
-      </nav>
-    </div>
-  </header>
-
-<div class="cta-wrapper">
-  <a href="/calendar/" class="cta-button">
-    🏁 아마추어 바둑대회 일정
-  </a>
-</div>
-
-<div class="cta-wrapper">
-  <a href="/joseki/" class="cta-button">
-    정석 공부
-  </a>
-</div>
-
-<div class="cta-wrapper">
-  <a href="/board/" class="cta-button">
-    게시판
-  </a>
-</div>
-
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>도구 모음</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='45' fill='%23000'/><circle cx='38' cy='42' r='9' fill='%23fff'/></svg>">
 <style>
-.cta-wrapper {
-  display: flex;
-  justify-content: center;   /* 가로 중앙 */
-  align-items: center;       /* 세로 중앙 (필요 시) */
-  margin-top: 1.5rem;
-  margin-bottom: 2rem;
+:root { --bg: #F6F3EB; --text: #1C1C1C; --muted: #6B6B6B; --accent: #27427F; --line: rgba(28, 28, 28, .16); }
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #0D1524; --text: #E6EAF2; --muted: #93A0B8; --accent: #9DB9FF; --line: rgba(230, 234, 242, .16); }
 }
-.cta-button {
-  display: inline-block;
-  background: linear-gradient(90deg, #2563eb, #1d4ed8);
-  color: white;
-  font-size: 1.2rem;
-  font-weight: 700;
-  padding: 0.9rem 1.8rem;
-  border-radius: 0.75rem;
-  text-decoration: none;
-  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
-  transition: transform 0.2s ease, background 0.3s ease;
-}
-.cta-button:hover {
-  background: linear-gradient(90deg, #1d4ed8, #1e3a8a);
-  transform: scale(1.05);
-}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text); font-family: system-ui, "Malgun Gothic", "Apple SD Gothic Neo", sans-serif; line-height: 1.5; word-break: keep-all; overflow-wrap: anywhere; }
+main { max-width: 720px; margin: 0 auto; padding: 40px 20px; }
+h1 { margin: 0 0 32px; font-size: 1.75rem; }
+h2 { margin: 0 0 8px; font-size: .95rem; color: var(--muted); }
+section + section { margin-top: 32px; }
+ul { margin: 0; padding: 0; list-style: none; border-top: 1px solid var(--line); }
+li { border-bottom: 1px solid var(--line); }
+li a { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 4px 16px; min-height: 48px; padding: 14px 0; color: inherit; text-decoration: none; }
+.info { flex: 1 1 360px; min-width: 0; }
+.name { display: block; font-weight: 700; }
+.desc { display: block; font-size: .93rem; color: var(--muted); }
+.meta { font-size: .8rem; color: var(--muted); }
+li a:hover .name, li a:focus-visible .name { color: var(--accent); }
+a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 </style>
+</head>
+<body>
+<main>
+<h1>도구 모음</h1>
 
-  <main class="mx-auto max-w-6xl px-4 py-8">
-    <!-- Links Tab -->
-    <section id="tab-links" class="tab-pane grid gap-6">
-      <div class="grid md:grid-cols-3 gap-6">
-        <!-- 온라인 대국사이트 -->
-         <article class="rounded-2xl shadow-sm border border-slate-200/60 dark:border-slate-800 bg-[var(--card-bg)] backdrop-blur-md p-5">
-          <header class="mb-3"><h2 class="font-semibold">대국사이트</h2></header>
-          <ul class="grid gap-2" id="channelsList">
-            <li><a class="row" href="https://online-go.com/" target="_blank" rel="noopener">OGS (Online-Go)</a>
-            <span class="text-sm text-gray-600 ml-2">해외(영미권) 바둑사이트</span></li>
-            <li><a class="row" href="https://tygem.com/" target="_blank" rel="noopener">타이젬바둑</a></li>
-            <li><a class="row" href="https://www.foxwq.com/soft/foreign.html" target="_blank" rel="noopener">한큐바둑 설치페이지</a></li>
-            <li><a class="row" href="https://cyberoro.com/" target="_blank" rel="noopener">사이버오로</a></li>
-            <li><a class="row" href="https://baduk.hangame.com/" target="_blank" rel="noopener">한게임바둑</a></li>
-
-          </ul>
-        </article>
-
-        <!-- 사활, 정석 사이트 -->
-        <article class="rounded-2xl shadow-sm border border-slate-200/60 dark:border-slate-800 bg-[var(--card-bg)] backdrop-blur-md p-5">
-          <header class="mb-3"><h2 class="font-semibold">사활, 정석 사이트</h2></header>
-          <ul class="grid gap-2" id="channelsList">
-            <li><a class="row" href="https://www.101weiqi.com/" target="_blank" rel="noopener">101围棋网</a><span class="text-sm text-gray-600 ml-2">사활 문제풀이 사이트</span></li>
-            <li><a class="row" href="https://broryda.github.io/board/%EC%82%AC%ED%99%9C%EB%AC%B8%EC%A0%9C%EC%A7%91-%EB%A7%81%ED%81%AC-%EB%AA%A8%EC%9D%8C/" target="_blank" rel="noopener">101 사활문제집 링크모음</a></li>
-            <li><a class="row" href="https://josekipedia.com/" target="_blank" rel="noopener">josekipedia</a><span class="text-sm text-gray-600 ml-2">정석 변화도 사이트</span></li>
-          </ul>
-        </article>
-
-         <!-- 바둑 관련 유튜브 채널 -->
-        <article class="rounded-2xl shadow-sm border border-slate-200/60 dark:border-slate-800 bg-[var(--card-bg)] backdrop-blur-md p-5">
-          <header class="mb-3"><h2 class="font-semibold">바둑 관련 유튜브 채널</h2></header>
-          <ul class="grid gap-2" id="channelsList">
-            <li><a class="row" href="https://www.youtube.com/@baduk_tv" target="_blank" rel="noopener">바둑티비</a></li>
-            <li><a class="row" href="https://www.youtube.com/@kbaduktv" target="_blank" rel="noopener">K바둑</a></li>
-            <li><a class="row" href="https://www.youtube.com/@leehyunwooktv" target="_blank" rel="noopener">이현욱프로</a></li>
-            <li><a class="row" href="https://www.youtube.com/@바둑사관학교" target="_blank" rel="noopener">바둑사관학교</a></li>
-            <li><a class="row" href="https://www.youtube.com/@badukheesung" target="_blank" rel="noopener">이희성프로</a>
-            <span class="text-sm text-gray-600 ml-2">고급 AI 수법 다수</span></li>
-            <li><a class="row" href="https://www.youtube.com/@바둑알려주는남자" target="_blank" rel="noopener">바둑알려주는남자</a>
-            <span class="text-sm text-gray-600 ml-2">과거 바둑기보 해설 위주</span></li>
-            
-          </ul>
-        </article>
-       <!-- AI 관련 사이트 -->
-        <article class="rounded-2xl shadow-sm border border-slate-200/60 dark:border-slate-800 bg-[var(--card-bg)] backdrop-blur-md p-5">
-          <header class="mb-3"><h2 class="font-semibold">AI 관련 사이트</h2></header>
-          <ul class="grid gap-2" id="channelsList">
-            <li><a class="row" href="https://blog.naver.com/wonsiksnz" target="_blank" rel="noopener">세븐틴 바둑 인공지능 설치 블로그</a></li>
-            <li><a class="row" href="https://ai-sensei.com/" target="_blank" rel="noopener">AI-SENSEI</a>
-            <span class="text-sm text-gray-600 ml-2"><a class="row" href="https://www.youtube.com/watch?v=VBePV5gCGKU" target="_blank" rel="noopener"> AI-SENSEI 사용법 설명 링크</a></span></li>
-            <li><a class="row" href="https://katagui.baduk.club/" target="_blank" rel="noopener">KATAGUI</a></li>
-          </ul>
-        </article>
-
-        <!--바둑관련 소식 사이트 -->
-        <article class="rounded-2xl shadow-sm border border-slate-200/60 dark:border-slate-800 bg-[var(--card-bg)] backdrop-blur-md p-5">
-          <header class="mb-3"><h2 class="font-semibold">바둑관련 소식 사이트</h2></header>
-          <ul class="grid gap-2" id="channelsList">
-            <li><a class="row" href="http://www.badukilbo.com/" target="_blank" rel="noopener">바둑일보</a></li>
-            <li><a class="row" href="https://baduktime.com/" target="_blank" rel="noopener">바둑타임</a>
-            <span class="text-sm text-gray-600 ml-2">입문, 초급자를 위한 학습자료 다수</span></li>
-            <li><a class="row" href="https://www.kbaduk.or.kr/" target="_blank" rel="noopener">대한바둑협회</a></li>
-            <li><a class="row" href="https://www.baduk.or.kr/" target="_blank" rel="noopener">한국기원</a></li>
-            <li><a class="row" href="https://blog.naver.com/baduknews" target="_blank" rel="noopener">학생바둑대회 소식 블로그</a></li>
-          </ul>
-        </article>
-      </div>
-    </section>
-
-   
-
-    
-    
+<section>
+<h2>바둑</h2>
+<ul>
+<li><a href="tools/pogan-grade/">
+<span class="info">
+<span class="name">포석 난이도 분류 도구</span>
+<span class="desc">포석 문제 5,820개를 보고 난이도를 다시 나누는 도구. 결과 파일을 주고받아 이어서 작업.</span>
+</span>
+<span class="meta">4.9MB · 2027-01-02</span>
+</a></li>
+</ul>
+</section>
 </main>
-
-  <footer class="mx-auto max-w-6xl px-4 pb-10 text-sm text-slate-500 dark:text-slate-400">
-    <div class="pt-6 border-t border-slate-200/60 dark:border-slate-800">
-      © <span id="year"></span> Baduk Study Hub · GitHub Pages
-    </div>
-  </footer>
-
-  <!-- Modals & Templates -->
-  <dialog id="addLinkModal" class="rounded-2xl p-0 w-full max-w-md bg-[var(--card-bg)] backdrop-blur-md border border-slate-200/60 dark:border-slate-800">
-    <form method="dialog">
-      <header class="p-4 border-b border-slate-200/60 dark:border-slate-800 flex items-center justify-between">
-        <h3 class="font-semibold">링크 추가</h3>
-        <button class="text-slate-500" value="cancel">✕</button>
-      </header>
-      <div class="p-4 grid gap-3">
-        <input id="newLinkTitle" class="input" placeholder="제목 (예: 101围棋网)" />
-        <input id="newLinkUrl" class="input" placeholder="https://" />
-        <input id="newLinkTag" class="input" placeholder="태그 (예: 사활, 손빨, 강의)" />
-      </div>
-      <footer class="p-4 flex justify-end gap-2 border-t border-slate-200/60 dark:border-slate-800">
-        <button class="btn" value="cancel">취소</button>
-        <button class="btn" id="confirmAddLink" value="default">추가</button>
-      </footer>
-    </form>
-  </dialog>
-
-  <template id="rowTemplate">
-    <li class="row flex items-center justify-between gap-3">
-      <a class="flex-1 truncate hover:underline" target="_blank" rel="noopener"></a>
-      <span class="tag text-xs"></span>
-      <button class="text-xs text-red-500 hover:underline remove">삭제</button>
-    </li>
-  </template>
-
-  
-
-  <!-- Small UI helpers -->
-  <style>
-  /* 리스트 아이템 (각 링크 행) */
-  .row {
-    @apply p-3 rounded-xl border border-slate-200/70 dark:border-slate-700 
-           bg-gradient-to-br from-slate-50 to-blue-50 
-           dark:from-slate-800 dark:to-slate-900 
-           shadow-sm hover:shadow-md hover:scale-[1.01] 
-           transition duration-200 ease-in-out;
-  }
-
-  /* 버튼 */
-  .btn {
-    @apply px-3 py-2 rounded-lg text-sm font-semibold 
-           border border-slate-300/70 dark:border-slate-700 
-           bg-gradient-to-r from-blue-500 to-blue-600 
-           hover:from-blue-600 hover:to-blue-700 
-           text-white shadow-sm hover:shadow-lg 
-           transition duration-200 ease-in-out;
-  }
-
-  /* 입력창 */
-  .input {
-    @apply w-full rounded-lg border border-slate-300/70 dark:border-slate-700 
-           bg-slate-50 dark:bg-slate-900/70 p-2.5 
-           focus:ring-2 focus:ring-blue-400 focus:border-blue-400 
-           outline-none transition duration-200;
-  }
-
-  /* 카드 영역 (각 섹션) */
-  article {
-    @apply bg-white/80 dark:bg-slate-900/70 
-           border border-slate-200/70 dark:border-slate-700 
-           rounded-2xl shadow-md hover:shadow-lg transition duration-300;
-  }
-</style>
 </body>
 </html>
