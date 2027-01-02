@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T12:45:24.643Z",
+  "updatedAt": "2027-01-02T12:45:32.585Z",
   "entries": [
     {
       "nickname": "사활의신",
@@ -84,13 +84,6 @@
       "elo": 1850,
       "streakCurrent": 1,
       "createdAt": "2026-12-31T09:13:29.702Z"
-    },
-    {
-      "nickname": "김근영",
-      "solvedCount": 6161,
-      "elo": 1820,
-      "streakCurrent": 1,
-      "createdAt": "2027-01-01T11:54:54.089Z"
     },
     {
       "nickname": "전주양동일",
@@ -311,10 +304,10 @@
     },
     {
       "nickname": "만상",
-      "solvedCount": 1753,
+      "solvedCount": 1754,
       "elo": 930,
       "streakCurrent": 1,
-      "createdAt": "2027-01-02T12:45:24.377Z"
+      "createdAt": "2027-01-02T12:45:30.795Z"
     },
     {
       "nickname": "그린",
@@ -1036,6 +1029,13 @@
       "elo": 300,
       "streakCurrent": 0,
       "createdAt": "2027-01-02T02:06:53.810Z"
+    },
+    {
+      "nickname": "김근영",
+      "solvedCount": 0,
+      "elo": 300,
+      "streakCurrent": 0,
+      "createdAt": "2027-01-02T12:45:31.081Z"
     },
     {
       "nickname": "Joayes",
